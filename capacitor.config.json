@@ -1,0 +1,6 @@
+{
+  "appId": "com.investmentcoach.vip",
+  "appName": "Investment Coach VIP",
+  "webDir": "frontend/dist",
+  "bundledWebRuntime": false
+}
